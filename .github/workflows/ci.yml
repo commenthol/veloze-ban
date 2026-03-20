@@ -4,19 +4,32 @@ name: CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   pull_request:
-    branches: []
+    #branches: []
 
 env:
-  CI: "true"
+  CI: 'true'
 
 jobs:
-  build:
+  test:
     runs-on: ubuntu-latest
+
+    services:
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
     strategy:
       matrix:
-        node: [ 20, 22 ]
+        node: [24]
+
     name: Node ${{ matrix.node }}
     steps:
       - uses: actions/checkout@v4
@@ -27,4 +40,3 @@ jobs:
       - run: npm version
       - run: npm install --ignore-scripts
       - run: npm run ci
-
