@@ -1,0 +1,12 @@
+version: '3'
+services:
+  redis:
+    # https://hub.docker.com/_/redis
+    image: docker.io/library/redis:8-alpine
+    ports:
+      - '6379:6379'
+
+networks:
+  hostnet:
+    external: true
+    name: host
