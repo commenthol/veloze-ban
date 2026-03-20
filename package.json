@@ -1,6 +1,6 @@
 {
   "name": "@veloze/ban",
-  "version": "1.0.0-0",
+  "version": "0.1.0",
   "description": "IP ban middleware",
   "keywords": [],
   "homepage": "https://github.com/commenthol/veloze-ban",
@@ -39,7 +39,7 @@
   "mocha": {
     "color": true,
     "recursive": true,
-    "timeout": 2e3
+    "timeout": 2000
   },
   "dependencies": {
     "debug-level": "^4.1.1",
