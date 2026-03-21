@@ -384,7 +384,7 @@ class RedisStore {
 [npm-badge]: https://badgen.net/npm/v/@veloze/ban
 [npm]: https://www.npmjs.com/package/@veloze/ban
 [types-badge]: https://badgen.net/npm/types/@veloze/ban
-[actions-badge]: https://github.com/commenthol/veloze-ban/workflows/CI/badge.svg?branch=main&event=push
+[actions-badge]: https://github.com/commenthol/veloze-ban/actions/workflows/ci.yml/badge.svg
 [actions]: https://github.com/commenthol/veloze-ban/actions/workflows/ci.yml?query=branch%3Amain
 [veloze]: https://github.com/commenthol/veloze
 [express]: http://expressjs.com/
